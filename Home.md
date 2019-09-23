@@ -1,1 +1,7 @@
-#  Sam's SEC-335 Tech Journal
+#  Sam's Tech Journal
+## Course Journal
+* [[SEC335-F19]]
+
+***
+
+# Topics
