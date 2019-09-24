@@ -13,3 +13,5 @@ Configuring DNS:
 * Verify that clients can resolve server IP's
 
 [Lab prep and results](https://docs.google.com/document/d/1zrVm0huzBmm2pG0M5sXCPxOYXptQ5pDvuHiaCDdxOGI/edit?usp=sharing)
+
+[back](https://github.com/sambeaudet/Tech-Journal/wiki/NET330-F19)
