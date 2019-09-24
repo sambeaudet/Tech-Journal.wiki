@@ -1,6 +1,8 @@
 In this lab:
 * Configuring a university network with 5 subnets (+2 unused subnets/vlans)
 
+[Lab setup](https://docs.google.com/document/d/1Jw8-VlvFF1RWJv_4RAHyeDqFsT5EQ41ga7GZqgMEpjg/edit?usp=sharing)
+
 Useful Commands:
 * (config)ip routing (turns on routing on multilayer switches)
 * (config)interface vlan 100 (brings you into vlan interface config mode)
