@@ -12,3 +12,4 @@ Configuring DNS:
 * Update DHCP server to assign DNS server to clients
 * Verify that clients can resolve server IP's
 
+[Lab prep and results](https://docs.google.com/document/d/1zrVm0huzBmm2pG0M5sXCPxOYXptQ5pDvuHiaCDdxOGI/edit?usp=sharing)
