@@ -36,3 +36,5 @@ Usually done in combination with a port scan
  
 NMAP scan example/Online Resources
 * https://svn.nmap.org/nmap/zenmap/share/zenmap/config/scan_profile.usp
+
+[back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
