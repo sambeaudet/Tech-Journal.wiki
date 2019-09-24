@@ -13,3 +13,5 @@ DHCP Relay:
 * * Make sure to change devices from static to DHCP.
 
 [Lab prep and results](https://docs.google.com/document/d/1eoxbPelXEh2i_djlZM7YYd-DY_8SK2YwodKKE_guOo4/edit?usp=sharing)
+
+[back](https://github.com/sambeaudet/Tech-Journal/wiki/NET330-F19)
