@@ -1,31 +1,31 @@
 fping:
 nmap 192.168.3.0/24 -g
-*Will ping any live host found on the given network
+* Will ping any live host found on the given network
 NMAP Default Scan:
-*nmap -sS 192.168.3.0/24(router ip address/netmask)
+* nmap -sS 192.168.3.0/24(router ip address/netmask)
 
 Nmap -sC (target 1 ip)
 
 Smb-os-discovery
-*OS, NetBIOS, workgorup, system time
+* OS, NetBIOS, workgorup, system time
 nbstat: NetBIOS name: SEC335-TGT1
 
 TCP Connect Scan:
-*nmap -sT 192.168.3.0/24
+* nmap -sT 192.168.3.0/24
 FIN scan:
-*nmap -sF (routerip/netmask)
+* nmap -sF (routerip/netmask)
 
 Run a Syn-scan against a target list:
-*Nmap -iL nmaphosts(filename) -sS -p 80(port#)
+* Nmap -iL nmaphosts(filename) -sS -p 80(port#)
 
  
 OS Detection:
-*Nmap -O (*IP Address*) --osscan-limit
+* Nmap -O (*IP Address*) --osscan-limit
 
  
 NMAP Category Scans
-*-sC or --script
-**Enables common scripts
+* -sC or --script
+** Enables common scripts
 --script-args ,  --script-args-file  ,  --script-help
 --script-trace  ,  --script-updatedb
 Debugging and dev
@@ -35,4 +35,4 @@ Usually done in combination with a port scan
  
  
 NMAP scan example/Online Resources
-*https://svn.nmap.org/nmap/zenmap/share/zenmap/config/scan_profile.usp
+* https://svn.nmap.org/nmap/zenmap/share/zenmap/config/scan_profile.usp
