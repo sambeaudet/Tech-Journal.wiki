@@ -1,4 +1,4 @@
-[back](https://github.com/sambeaudet/Tech-Journal/wiki/NET330-F19)
+
 
 
 This lab demonstrates the packet exchange between client and dhcp server when leasing an address.
