@@ -42,3 +42,5 @@ All commands entered in CMD
 
 Sort by file size
 ls -S -l
+
+[back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
