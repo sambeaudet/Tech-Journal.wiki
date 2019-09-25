@@ -1,5 +1,5 @@
-Cewl creates a wordlist from a html page that can be used to guess at usernames and passwords.
-
+Cewl 
+* creates a wordlist from a html page that can be used to guess at usernames and passwords.
 * cewl (ip)
 * * creates a wordlist from the web page found
 * cewl -h
