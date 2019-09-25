@@ -1,7 +1,7 @@
 
 **Cewl**
 * creates a wordlist from a html page that can be used to guess at usernames and passwords.
-* cewl (ip)
+* cewl (ip) -w (output file name)
 * * creates a wordlist from the web page found
 * cewl -h
 * * for help
@@ -9,7 +9,7 @@
 
 **rsmangler**
 * setting minimum and maximum word length and setting scan speed:
-* * rsmangler -m 9 -x 12 -T --file (textfile that is being mangled)
+* * rsmangler -m 9 -x 12 -T --file (textfile that is being mangled) < mangledfilename.txt
 * [Manpage](https://tools.kali.org/password-attacks/rsmangler)
 
 
