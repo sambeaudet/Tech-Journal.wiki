@@ -11,9 +11,23 @@ rsmangler
 * * rsmangler -m 9 -x 12 -T --file (textfile that is being mangled)
 * [Manpage](https://tools.kali.org/password-attacks/rsmangler)
 
+
+
 MEDUSA
 * Parallel Network Login Auditor/brute forcer
 * [Manpage](https://www.irongeek.com/i.php?page=backtrack-r1-man-pages/medusa)
+
+NCrack
+* Tool for network authentication cracking.
+* checks for weak or default passwords and performs brute-force attacks
+* * scan checks procure credentials against specified targets. 
+* [Manpage](https://nmap.org/ncrack/man.html)
+
+Hydra
+* login cracker utilizing protocol attacks. 
+* shows ease of gaining unauthorized access from remote to a system
+* [Manpage](http://www.irongeek.com/i.php?page=backtrack-r1-man-pages/hydra)
+
 
 [Lab prep and results](https://docs.google.com/document/d/1tJYhPbGcRQqOtT6Hql-5PZi0urn8YwrU9o6Ircw0Rug/edit?usp=sharing)
 
