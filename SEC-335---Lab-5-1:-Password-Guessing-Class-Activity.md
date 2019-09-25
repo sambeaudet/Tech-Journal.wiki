@@ -1,4 +1,4 @@
-Cewl 
+**Cewl **
 * creates a wordlist from a html page that can be used to guess at usernames and passwords.
 * cewl (ip)
 * * creates a wordlist from the web page found
@@ -6,24 +6,24 @@ Cewl
 * * for help
 * [Manpage](http://manpages.ubuntu.com/manpages/bionic/man1/cewl.1.html)
 
-rsmangler
+**rsmangler**
 * setting minimum and maximum word length and setting scan speed:
 * * rsmangler -m 9 -x 12 -T --file (textfile that is being mangled)
 * [Manpage](https://tools.kali.org/password-attacks/rsmangler)
 
 
 
-MEDUSA
+**MEDUSA**
 * Parallel Network Login Auditor/brute forcer
 * [Manpage](https://www.irongeek.com/i.php?page=backtrack-r1-man-pages/medusa)
 
-NCrack
+**NCrack**
 * Tool for network authentication cracking.
 * checks for weak or default passwords and performs brute-force attacks
 * * scan checks procure credentials against specified targets. 
 * [Manpage](https://nmap.org/ncrack/man.html)
 
-Hydra
+**Hydra**
 * login cracker utilizing protocol attacks. 
 * shows ease of gaining unauthorized access from remote to a system
 * [Manpage](http://www.irongeek.com/i.php?page=backtrack-r1-man-pages/hydra)
