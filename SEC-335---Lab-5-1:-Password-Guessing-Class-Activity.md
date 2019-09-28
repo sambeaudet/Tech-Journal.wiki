@@ -17,6 +17,7 @@
 **MEDUSA**
 * Parallel Network Login Auditor/brute forcer
 * [Manpage](https://www.irongeek.com/i.php?page=backtrack-r1-man-pages/medusa)
+* medusa -h (target ip) -u (username) -P (password file) -M (module(*ssh*)) -n (port(*22))
 
 **NCrack**
 * Tool for network authentication cracking.
