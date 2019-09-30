@@ -28,13 +28,16 @@ NMAP Category Scans
 ** Enables common scripts
 --script-args ,  --script-args-file  ,  --script-help
 --script-trace  ,  --script-updatedb
-Debugging and dev
- 
-Usually done in combination with a port scan
- 
+
+Output
+* -oN
+* * normal output
+* -oX
+* * XML output
  
  
 NMAP scan example/Online Resources
 * https://svn.nmap.org/nmap/zenmap/share/zenmap/config/scan_profile.usp
+[Output](https://nmap.org/book/man-output.html)
 
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
