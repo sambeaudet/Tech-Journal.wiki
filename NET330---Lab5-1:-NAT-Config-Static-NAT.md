@@ -6,6 +6,7 @@ The goal is to masquerade the webserver source ip, 10.0.0.2, with a public/globa
 
 Router 1:
 * ip route 30.0.0.0 255.0.0.0 20.0.0.1
+
 Router 0:
 * ip route 50.0.0.0 255.0.0.0 20.0.0.2
 
