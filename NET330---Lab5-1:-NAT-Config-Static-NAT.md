@@ -1,3 +1,5 @@
+![](https://drive.google.com/file/d/1SGVA9ailt0fEi_PxnYfptUtw0a22_O-D/view?usp=sharing)
+
 NAT works by translating a local/private address into a public/global address
 
 The goal is to masquerade the webserver source ip, 10.0.0.2, with a public/global ip of 50.0.0.1, so pcs on the 30.0.0.0 network won't know the source ip of the webserver
