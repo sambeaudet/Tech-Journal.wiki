@@ -14,7 +14,7 @@ Router 0:
 
 ***Configuring Static NAT***
 
-Router 1:
+Router 1: (defining Inside and Outside interfaces)
 * interface fastEthernet 0/0
 * ip nat inside
 * exit
