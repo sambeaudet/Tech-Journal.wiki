@@ -1,6 +1,7 @@
 In this lab, the generic server from the previous lab is configured to provide ip addresses to network clients. 
 
 ***Creating DHCP Pools***
+
 On the dhcp server, under services-DHCP, you can assign ranges of IPs to be available for lease for each vlan segment. 
 The range must not exceed the scope of their vlan, and ensure there are enough hosts available in these ranges.
 
@@ -8,6 +9,7 @@ The range must not exceed the scope of their vlan, and ensure there are enough h
 * make sure netmask is correct
 
 ***Configure DHCP Relay***
+
 DHCP requests are broadcasts and cannot cross a router without being directed.
 The router must be told to forward requests from the vlans to the dhcp server with ip helper-address
 
