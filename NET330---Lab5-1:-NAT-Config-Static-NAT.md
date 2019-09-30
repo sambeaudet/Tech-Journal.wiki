@@ -1,8 +1,8 @@
-![](https://ibb.co/QQnp7Hk)
-
 NAT works by translating a local/private address into a public/global address
 
 The goal is to masquerade the webserver source ip, 10.0.0.2, with a public/global ip of 50.0.0.1, so pcs on the 30.0.0.0 network won't know the source ip of the webserver
+
+[Guide](https://docs.google.com/document/d/1tErQpDkvXO02DP08FEjj8Jt0lBmRsG2aWyg0VUhsfwQ/edit?usp=sharing)
 
 ***Configuring Routing***
 
