@@ -2,6 +2,7 @@
 
 In this lab:
 * Configuring a university network with 5 subnets (+2 unused subnets/vlans)
+* straightforward network setup
 
 [Lab setup](https://docs.google.com/document/d/1Jw8-VlvFF1RWJv_4RAHyeDqFsT5EQ41ga7GZqgMEpjg/edit?usp=sharing)
 
