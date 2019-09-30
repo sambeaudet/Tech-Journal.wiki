@@ -1,4 +1,4 @@
-(https://drive.google.com/file/d/1SGVA9ailt0fEi_PxnYfptUtw0a22_O-D/view?usp=sharing)
+![](https://ibb.co/QQnp7Hk)
 
 NAT works by translating a local/private address into a public/global address
 
