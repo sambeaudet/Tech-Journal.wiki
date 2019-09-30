@@ -9,3 +9,7 @@ db_import
 db_nmap
 
 help
+
+hosts
+
+services
