@@ -21,3 +21,5 @@ Assign pool access rule to interface with nat statement
 
 check translations
 * show ip nat translations
+
+[back](https://github.com/sambeaudet/Tech-Journal/wiki/NET330-F19)
