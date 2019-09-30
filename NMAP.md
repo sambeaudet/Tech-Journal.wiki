@@ -38,6 +38,6 @@ Output
  
 NMAP scan example/Online Resources
 * https://svn.nmap.org/nmap/zenmap/share/zenmap/config/scan_profile.usp
-[Output](https://nmap.org/book/man-output.html)
+* [Output](https://nmap.org/book/man-output.html)
 
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
