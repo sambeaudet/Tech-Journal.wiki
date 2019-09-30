@@ -26,3 +26,6 @@ Router 1:
 
 Router 1:
 * ip nat inside source static 10.0.0.2 50.0.0.1
+
+
+[back](https://github.com/sambeaudet/Tech-Journal/wiki/NET330-F19)
