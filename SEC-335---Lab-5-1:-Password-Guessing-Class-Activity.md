@@ -28,6 +28,7 @@
 **Hydra**
 * login cracker utilizing protocol attacks. 
 * shows ease of gaining unauthorized access from remote to a system
+* hydra -f (targetip) -l (username) -P (password file.txt) ssh
 * [Manpage](http://www.irongeek.com/i.php?page=backtrack-r1-man-pages/hydra)
 
 
