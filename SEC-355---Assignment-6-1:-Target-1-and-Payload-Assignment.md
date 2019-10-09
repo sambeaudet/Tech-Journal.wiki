@@ -25,4 +25,20 @@ It utilizes reflective dll injection which allows the manipulation and creation 
 
 ***
 
+Sources
+
+https://www.offensive-security.com/metasploit-unleashed/payloads/
+https://www.tutorialspoint.com/metasploit/metasploit_payload.htm
+https://metasploit.help.rapid7.com/docs/working-with-payloads
+https://www.offensive-security.com/metasploit-unleashed/payload-types/
+http://silentmalik.blogspot.com/2014/09/payload-basics-continuation-of.html
+https://doubleoctopus.com/security-wiki/threats-and-tools/meterpreter/
+https://whatis.techtarget.com/fileformat/DLL-Dynamic-link-library-file
+https://www.howtogeek.com/162282/what-activex-controls-are-and-why-theyre-dangerous/
+https://www.dell.com/support/article/us/en/04/sln288643/what-is-data-execution-prevention-dep?lang=en
+https://amriunix.com/post/cve-2007-2447-samba-usermap-script/
+https://www.grc.com/port_139.htm
+
+***
+
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
