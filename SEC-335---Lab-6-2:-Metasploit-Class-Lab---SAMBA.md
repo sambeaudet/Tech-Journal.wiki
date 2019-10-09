@@ -10,3 +10,7 @@ Target 1 uses Samba version 3.0.20
 * * * dll code injection for gaining shell
 
 [Lab Guide](https://docs.google.com/document/d/1ebUoBI2r-jSfVuzrcQ_MKVYv5DGWXmVTfYAkoGs4PEM/edit?usp=sharing)
+
+***
+
+[back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
