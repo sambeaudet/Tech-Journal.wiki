@@ -20,3 +20,7 @@ Mysql_login auxiliary scanner
 SSH_login auxiliary scanner
 * use auxiliary/scanner/ssh/ssh_login
 * * cracks ssh username/passwords against a target
+
+***
+
+[back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
