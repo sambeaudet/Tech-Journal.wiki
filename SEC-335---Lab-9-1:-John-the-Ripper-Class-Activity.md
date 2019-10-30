@@ -1,0 +1,15 @@
+Combine /etc/passwd and /etc/shadow file with "unshadow"
+* unshadow /etc/passwd /etc/shadow > hash_list_to_crack.txt
+
+Run JTR against new file:
+* john hash_list_to_crack.txt
+
+***
+
+By default, goes through 3 modes in order:
+
+Single-Crack: fast variations of username and other strings from passwd file
+
+Wordlist-Crack: Uses default john password dictionary
+
+Incremental: Brute-force – will typically run until stopped by user
