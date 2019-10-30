@@ -13,3 +13,5 @@ Single-Crack: fast variations of username and other strings from passwd file
 Wordlist-Crack: Uses default john password dictionary
 
 Incremental: Brute-force – will typically run until stopped by user
+
+[back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
