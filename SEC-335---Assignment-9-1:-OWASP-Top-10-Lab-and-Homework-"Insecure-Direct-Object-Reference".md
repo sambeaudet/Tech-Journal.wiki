@@ -6,4 +6,6 @@ Client-State Manipulation and Path Traversal
 
 [IDOR Notes](https://docs.google.com/document/d/1iAXdmK7Cx7FKc2-mm5U93X-2iwuOnwVobRIYS2kwB6Y/edit?usp=sharing)
 
+***
+
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
