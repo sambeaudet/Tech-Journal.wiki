@@ -27,3 +27,26 @@ Step 2 - Firewall rules
 * * destination port 80
 * * protocol tcp
 * * description "Allow Wan Access to Web01 HTTP"
+
+* Firewall rule for LAN-to-DMZ allowing 80/tcp from LAN to web01
+* * on DMZ-to-LAN, make the rule to accept connections back out:
+* * * action accept; state established enable
+
+* On LAN-to-WAN:
+* * action accept
+
+* WAN-to-LAN:
+* * create firewall, link zones, action accept; allow established connections
+
+***
+
+Step 3 - Configuring Fw-mgmt
+* Create both zones; assign interfaces
+
+* LAN-to-MGMT:
+* * allow 514/udp from LAN to log01
+* * Allow icmp to log01 from LAN
+* * * action accept; dest. IP; protocol icmp
+
+* MGMT-to-LAN:
+* * Allow MGMT to initiate any connection
