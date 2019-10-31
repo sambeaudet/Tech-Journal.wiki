@@ -8,4 +8,4 @@ Step 1 - Zone Policy Setting
 * set zone-policy zone (WAN/DMZ/LAN) interface (eth0-3)
 * set firewall name WAN-to-DMZ default-action drop
 * set firewall name WAN-to-DMZ enable-default-log
-* * ##do the same for DMZ-to-WAN
+* * **do the same for DMZ-to-WAN**
