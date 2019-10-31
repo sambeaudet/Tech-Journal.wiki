@@ -6,6 +6,24 @@
 
 Step 1 - Zone Policy Setting
 * set zone-policy zone (WAN/DMZ/LAN) interface (eth0-3)
+
 * set firewall name WAN-to-DMZ default-action drop
 * set firewall name WAN-to-DMZ enable-default-log
 * * **do the same for DMZ-to-WAN**
+
+* set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ
+* set zone-policy zone WAN from DMZ firewall name DMZ-to-WAN
+* * do same for LAN-to-DMZ
+***
+You can monitor **firewall logs** with
+* tail /var/log/messages
+
+***
+
+Step 2 - Firewall rules
+* The goal is to allow http traffic **from** WAN to DMZ:
+* * set firewall name WAN-to-DMZ rule 10 action accept
+* * set firewall name WAn-to-DMZ rule 10 destination address (web01's address)
+* * destination port 80
+* * protocol tcp
+* * description "Allow Wan Access to Web01 HTTP"
