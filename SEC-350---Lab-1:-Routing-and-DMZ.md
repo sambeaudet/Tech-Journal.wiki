@@ -4,8 +4,8 @@
 
 Step 1 - Establish interfaces on FW01
 * set interfaces ethernet (eth#) description (name of network(SEC350-WAN)
-* if need be, delete eth0 interface containing DHCP:
-* * delete interfaces ethernet eth0 address DHCP
+if need be, delete eth0 interface containing DHCP:
+* delete interfaces ethernet eth0 address DHCP
 
 For FW01, interfaces should be:
 * eth0 - WAN
