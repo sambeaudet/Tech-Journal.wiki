@@ -17,3 +17,14 @@ For FW01, interfaces should be:
 Step 2 - Gateway and DNS on FW01
 * set system gateway-address
 * set system name-server
+
+***
+
+Step 3 - NAT and DNS Forwarding on FW01
+* set nat source rule 10 description “NAT FROM DMZ to WAN”
+* set nat source rule 10 outbound-interface eth0
+* set nat source rule 10 source address 172.16.50.0/29
+* set nat source rule 10 translation address masquerade
+
+* * Configure DNS forwarding
+* * * set service dns forwarding listen-on eth1
