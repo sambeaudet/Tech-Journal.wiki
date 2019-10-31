@@ -15,7 +15,7 @@ For FW01, interfaces should be:
 * eth1 - DMZ
 * eth2 - LAN
 
-* set interfaces ethernet (eth#) address (network address/cidr)
+set interfaces ethernet (eth#) address (network address/cidr)
 ***
 
 Step 2 - Gateway and DNS on FW01
