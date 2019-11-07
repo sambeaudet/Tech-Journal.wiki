@@ -61,9 +61,9 @@ rsyslog on web01:
 * * Important Note: @=UDP, @@=TCP
 
 Test rsyslog messaging from web01 to log01:
-(on log01) tail -f /var/log/messages
-(on web01) sudo systemctl restart rsyslog
-(on web01) logger -t test TESTFROMWEB01TOLOG01
+* (on log01) tail -f /var/log/messages
+* (on web01) sudo systemctl restart rsyslog
+* (on web01) logger -t test TESTFROMWEB01TOLOG01
 
 
 On rw01:
