@@ -54,6 +54,9 @@ Configuring web01
 * on DMZ
 * enable and start httpd
 * add 80 and 443 TCP to firewall
+* * firewall-cmd --permanent --add-port=80/tcp
+* * firewall-cmd --permanent --add-port=443/tcp
+* * firewall-cmd --reload
 
 
 rsyslog on web01:
