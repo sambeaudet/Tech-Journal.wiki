@@ -52,6 +52,8 @@ Configuring web01
 * on DMZ
 * enable and start httpd
 * add 80 and 443 TCP to firewall
+
+
 rsyslog on web01:
 * create in /etc/rsyslog.d:
 * * sec350.conf
