@@ -22,6 +22,7 @@ set interfaces ethernet (eth#) address (network address/cidr)
 Step 2 - Gateway and DNS on FW01
 * set system gateway-address (10.0.17.2)
 * set system name-server (10.0.17.2)
+* * 10.0.17.2 == WAN ("internet") gateway. Is also dns/name server
 
 ***
 
