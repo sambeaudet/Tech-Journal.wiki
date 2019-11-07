@@ -41,3 +41,5 @@ Step 3 - NAT and DNS Forwarding on FW01
 * Configure DNS forwarding
 * * set service dns forwarding listen-on eth1
 * * * do the same for all interfaces
+
+[Jump to "Firewall Rules"](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-4:-Network-Firewalls-I)
