@@ -21,7 +21,7 @@ You can monitor **firewall logs** with
 ***
 
 Step 2 - Firewall rules
-* The goal is to allow http traffic **from** WAN to DMZ:
+* allow http traffic **from** WAN to DMZ:
 * * set firewall name WAN-to-DMZ rule 10 action accept
 * * set firewall name WAn-to-DMZ rule 10 destination address (web01's address)
 * * destination port 80
