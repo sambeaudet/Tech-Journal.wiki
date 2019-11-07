@@ -46,4 +46,34 @@ Step 3 - NAT and DNS Forwarding on FW01
 * * set service dns forwarding listen-on eth1
 * * * do the same for all interfaces
 
+***
+
+Configuring web01
+* on DMZ
+* enable and start httpd
+* add 80 and 443 TCP to firewall
+rsyslog on web01:
+* create in /etc/rsyslog.d:
+* * sec350.conf
+* restart rsyslog
+* add in the sec350.conf file:
+* * user.notice @172.16.50.5(ip of log01/syslog)
+* * Important Note: @=UDP, @@=TCP
+
+Test rsyslog messaging from web01 to log01:
+(on log01) tail -f /var/log/messages
+(on web01) sudo systemctl restart rsyslog
+(on web01) logger -t test TESTFROMWEB01TOLOG01
+
+
+On rw01:
+* add static route (address of fw01 wan interface), mask 24, wan gateway and dns(10.0.17.2)
+
+***
+
+rsyslog services on log01
+* add 514 tcp and udp
+* * firewall-cmd --permanent --add-port=514/tcp
+* * firewall-cmd --permanent --add-port=514/udp
+* * firewall-cmd --reload
 [Jump to "Firewall Rules"](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-4:-Network-Firewalls-I)
