@@ -6,6 +6,7 @@
 
 Step 1 - Establish interfaces on FW01
 * set interfaces ethernet (eth#) description (name of network(SEC350-WAN)
+* * set interfaces ethernet eth0 description SEC350-WAN
 
 if need be, delete eth0 interface containing DHCP:
 * delete interfaces ethernet eth0 address DHCP
@@ -16,6 +17,8 @@ For FW01, interfaces should be:
 * eth2 - LAN
 
 set interfaces ethernet (eth#) address (network address/cidr)
+* set interfaces ethernet eth0 address 10.0.17.28/24
+* * should be set to the FW01 WAN interface IP (.28), NOT THE WAN GATEWAY  (.2) (which is on the WAN router, NOT FW01)
 
 ***
 
