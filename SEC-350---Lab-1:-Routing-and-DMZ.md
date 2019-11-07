@@ -1,5 +1,7 @@
 [Back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC350-F19)
 
+[Next: Logging](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-2:-Logging)
+
 [Lab Guide](https://docs.google.com/document/d/1U-vuOWs3Wg3Q9AuXX03ci-NFCjYoUHSMLQPJ_B0TWDk/edit?usp=sharing)
 
 ***
