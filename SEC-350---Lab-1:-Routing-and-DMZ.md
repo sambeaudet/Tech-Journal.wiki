@@ -16,6 +16,7 @@ For FW01, interfaces should be:
 * eth2 - LAN
 
 set interfaces ethernet (eth#) address (network address/cidr)
+
 ***
 
 Step 2 - Gateway and DNS on FW01
@@ -30,8 +31,10 @@ Step 3 - NAT and DNS Forwarding on FW01
 * set nat source rule 10 source address 172.16.50.0/29
 * set nat source rule 10 translation address masquerade
 
+
 * Create rule 15 for "NAT FROM LAN to WAN"
 * * outbound is the same, it is going out through WAN
+
 
 * Configure DNS forwarding
 * * set service dns forwarding listen-on eth1
