@@ -56,7 +56,7 @@ rsyslog on web01:
 * create in /etc/rsyslog.d:
 * * sec350.conf
 * restart rsyslog
-* add in the sec350.conf file:
+add in the sec350.conf file:
 * * user.notice @172.16.50.5(ip of log01/syslog)
 * * Important Note: @=UDP, @@=TCP
 
