@@ -34,7 +34,7 @@ Step 3 - NAT and DNS Forwarding on FW01
 
 **
 
-* Create rule 15 for "NAT FROM LAN to WAN"
+* Do the same--rule 15 for "NAT FROM LAN to WAN"
 * * outbound is the same, it is going out through WAN
 
 **
