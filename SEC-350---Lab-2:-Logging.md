@@ -7,6 +7,7 @@ Goals:
 * install & configure splunk
 
 Log Organization
+On Log01:
 * create new file in /etc/rsyslog.d called "03-sec350.conf" OR
 * wget -c http://10.0.17.100/sec350-F19/03-sec350.conf
 
