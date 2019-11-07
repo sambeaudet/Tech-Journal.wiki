@@ -7,4 +7,4 @@
 Fw01 Static Route
 
 Tell packets going to MGMT to go through the LAN interface on fw-mgmt:
-* set protocols static route 172.16.200.0/28
+* set protocols static route 172.16.200.0/28 next-hop 172.16.150.3
