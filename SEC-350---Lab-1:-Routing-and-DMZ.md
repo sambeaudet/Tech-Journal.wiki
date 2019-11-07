@@ -78,4 +78,5 @@ rsyslog services on log01
 * * firewall-cmd --permanent --add-port=514/tcp
 * * firewall-cmd --permanent --add-port=514/udp
 * * firewall-cmd --reload
+
 [Jump to "Firewall Rules"](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-4:-Network-Firewalls-I)
