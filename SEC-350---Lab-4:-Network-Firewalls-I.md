@@ -28,12 +28,18 @@ Step 2 - Firewall rules
 * * protocol tcp
 * * description "Allow Wan Access to Web01 HTTP"
 
+**
+
 * Firewall rule for LAN-to-DMZ allowing 80/tcp from LAN to web01
 * * on DMZ-to-LAN, make the rule to accept connections back out:
 * * * action accept; state established enable
 
+**
+
 * On LAN-to-WAN:
 * * action accept
+
+**
 
 * WAN-to-LAN:
 * * create firewall, link zones, action accept; allow established connections
