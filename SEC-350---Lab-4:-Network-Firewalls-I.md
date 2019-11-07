@@ -28,7 +28,19 @@ Step 2 - Firewall rules
 * * protocol tcp
 * * description "Allow Wan Access to Web01 HTTP"
 
+Tell DMZ-to-WAN to allow authorized connections initiated from the WAN back out again:
+* set firewall name DMZ-to-WAN rule 1 action accept
+* set firewall name DMZ-to-WAN rule 1 state established enable
+
 **
+
+DMZ and LAN Traffic
+* set firewall name DMZ-to-LAN default-action drop
+* set firewall name DMZ-to-LAN enable-default-log
+* do same for LAN-to-DMZ
+zone policy
+* set zone-policy zone LAN from DMZ firewall name DMZ-to-LAN
+* set zone-policy zone DMZ from LAN firewall name LAN-to-DMZ
 
 * Firewall rule for LAN-to-DMZ allowing 80/tcp from LAN to web01
 * * on DMZ-to-LAN, make the rule to accept connections back out:
