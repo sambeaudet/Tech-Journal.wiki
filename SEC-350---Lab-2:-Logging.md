@@ -20,9 +20,10 @@ Web01 authpriv logging
 
 * Sending authentication messages to log01 (syslog):
 * * add authpriv.* below user.notice, add ip for syslog (no mask) at the end
+* * * (file location: /etc/rsyslog.d)
 * restart rsyslog
 
-logs stored in /var/log/remote-syslog
+logs stored in /var/log/remote-syslog on log01
 
 ***
 
