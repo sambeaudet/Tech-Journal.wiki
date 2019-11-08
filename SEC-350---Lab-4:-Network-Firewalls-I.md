@@ -42,7 +42,13 @@ zone policy
 * set zone-policy zone LAN from DMZ firewall name DMZ-to-LAN
 * set zone-policy zone DMZ from LAN firewall name LAN-to-DMZ
 
-* Firewall rule for LAN-to-DMZ allowing 80/tcp from LAN to web01
+DMZ-to-LAN rule 10: Allow logging 
+* set firewall name DMZ-to-LAN rule 10 
+* action accept; destination address 172.16.200.11
+* ; destination port 514; protocol udp
+
+LAN-to-DMZ allowing 80/tcp from LAN to web01
+* set firewall name LAN-to-DMZ rule 
 * * on DMZ-to-LAN, make the rule to accept connections back out:
 * * * action accept; state established enable
 
