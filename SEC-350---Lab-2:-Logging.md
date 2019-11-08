@@ -65,6 +65,10 @@ Adding Data to Splunk
 search
 * index="remote-syslog"
 
+Change data load:
+* Click caution sign
+* * change 5000 to 4000 for max indexing
+
 ***
 
 enable SSH login on fw01
