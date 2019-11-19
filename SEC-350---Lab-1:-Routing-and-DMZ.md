@@ -6,6 +6,10 @@
 
 ***
 
+* set system login user (user) authentication plaintext-password (password) 
+* set system login user (user) level admin
+
+
 Step 1 - Establish interfaces on FW01
 * set interfaces ethernet (eth#) description (name of network(SEC350-WAN)
 * * set interfaces ethernet eth0 description SEC350-WAN
