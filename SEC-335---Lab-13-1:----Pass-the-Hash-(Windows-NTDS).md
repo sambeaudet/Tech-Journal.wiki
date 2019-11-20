@@ -1,0 +1,1 @@
+Active Directory located in windows/ntds/NTDS.dit
