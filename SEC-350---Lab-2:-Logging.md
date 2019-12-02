@@ -81,3 +81,11 @@ enable SSH login on fw01
 * set service ssh listen-address (address of fw01 WAN interface(10.0.17.28))
 * search ssh logs:
 * * index="remote-syslog" process=sshd "fw01-sam" OR "web01-sam"
+
+***
+
+[Next: Segmentation](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-3:-Segmentation)
+
+[Back: Routing and DMZ](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-1:-Routing-and-DMZ)
+
+[Back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC350-F19)
