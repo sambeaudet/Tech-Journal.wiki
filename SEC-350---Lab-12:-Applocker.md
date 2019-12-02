@@ -1,3 +1,5 @@
+[Next: Data Exfiltration](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350-Lab-13%3A-Data-Exfiltration/_edit)
+
 [Back: Zeek](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-11:-Zeek)
 
 [Back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC350-F19)
@@ -42,6 +44,8 @@
 * (BTV01): download Notepad++ from http://10.0.17.100
 
 ***
+
+[Next: Data Exfiltration](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350-Lab-13%3A-Data-Exfiltration/_edit)
 
 [Back: Zeek](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-11:-Zeek)
 
