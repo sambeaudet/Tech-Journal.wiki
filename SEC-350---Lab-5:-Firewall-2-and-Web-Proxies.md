@@ -4,4 +4,6 @@
 
 [Back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC350-F19)
 
+***
+
 [Lab Guide](https://docs.google.com/document/d/16WkKCVOkThEYW3fSr9uYqO1J1K8PdPdZsyKQ_12AeMQ/edit)
