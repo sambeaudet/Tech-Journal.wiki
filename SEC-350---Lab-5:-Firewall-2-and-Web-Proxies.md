@@ -8,14 +8,14 @@
 
 [Lab Guide](https://docs.google.com/document/d/16WkKCVOkThEYW3fSr9uYqO1J1K8PdPdZsyKQ_12AeMQ/edit)
 
-Goals:
+**Goals:**
 * Add restrictions to web traffic
 * Standardize timestamps
 * enhance logging of failed firewall traffic for better analysis
 
 **
 
-Logging of Firewall Denied Traffic
+**Logging of Firewall Denied Traffic**
 * add kernel logging:
 * * set system syslog host facility kern level debug
 
@@ -24,13 +24,13 @@ Logging of Firewall Denied Traffic
 
 **
 
-Allowing Network Time Protocol (NTP)
+**Allowing Network Time Protocol (NTP)**
 * Create rule on fw01 to allow web01 to update network time (udp/123) via the WAN.
 * allow established traffic from WAN to DMZ
 
 **
 
-Proxy01
+**Proxy01**
 * Configure on DMZ; 172.16.50.4/29
 * temporarily allow to initiate http traffic through WAN:
 * * DMZ-to-WAN rule 15, destination port 80/tcp, SOURCE address 172.16.50.4
@@ -39,7 +39,7 @@ Proxy01
 
 **
 
-Install Squid
+**Install Squid**
 * yum install squid
 * set proxy01 hostname
 * add sudo user
@@ -66,7 +66,7 @@ Notice the Logging, ACL and Rules labeled <SEC350 XXX.  We define:
 
 **
 
-Proxy01 rsyslog client config
+**Proxy01 rsyslog client config**
 * sending squid logs to log01 (/etc/rsyslog.d/sec350.conf)
 * * user.notice @172.16.200.10
 * * authpriv.* @172.16.200.10
@@ -75,7 +75,7 @@ Proxy01 rsyslog client config
 
 **
 
-Configuring WKS-Linux to use Web Proxy in the DMZ
+**Configuring WKS-Linux to use Web Proxy in the DMZ**
 * On LAN & setup, configure proxy settings:
 * * HTTP proxy: 172.16.50.4
 * * port 3128
@@ -100,10 +100,10 @@ Test access to UVM.EDU
 
 **
 
-Lock Down LAN-to-WAN Firewall
+**Lock Down LAN-to-WAN Firewall**
 * Remove LAN-to-WAN rule that accepted everything
 
-Linux Updates
+**Linux Updates**
 * configure yum on both web01 and log01 to use DMZ based proxy server to communicate to centos.org for updated software
 * * add your proxy address to the top of /etc/yum.conf on both web01 and log01
 * * * #SEC350
