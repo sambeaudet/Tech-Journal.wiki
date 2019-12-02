@@ -44,3 +44,16 @@ Install ntp and verify date
 * sudo apt-get update
 * sudo apt-get install zeek
 
+                        **
+
+Zeek files under /opt/zeek
+Config files /opt/zeek/etc
+logs /opt/zeek/logs
+
+Configs and Applications:
+* http://10.0.17.100/sec350-F19/zeek/
+
+                       **
+
+Open node.cfg
+* Configure similar to [images](https://docs.google.com/document/d/1rtQ-OQvpCzLn6TFCR3DqSt0vrJUPm0o5Kbgj6d29_3k/edit)
