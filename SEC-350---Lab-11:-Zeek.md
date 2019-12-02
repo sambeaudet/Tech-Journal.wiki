@@ -37,10 +37,9 @@ Install ntp and verify date
 
 **Installing Zeek**
 * [Zeek Download](http://zeek.org/download/packages.html)
-* sudo sh -c "echo 'deb * http://download.opensuse.org/repositories/security:/zeek/xUbuntu_18.04/ /' > /etc/apt/sources.list.d/security:zeek.list"
-* wget -nv 
+* sudo sh -c "echo 'deb http://download.opensuse.org/repositories/security:/zeek/xUbuntu_18.04/ /' > /etc/apt/sources.list.d/security:zeek.list"
+* wget -nv https://download.opensuse.org/repositories/security:zeek/xUbuntu_18.04/Release.key -O Release.key
 
-* https://download.opensuse.org/repositories/security:zeek/xUbuntu_18.04/Release.key -O Release.key
 * sudo apt-key add - < Release.key
 * sudo apt-get update
 * sudo apt-get install zeek
