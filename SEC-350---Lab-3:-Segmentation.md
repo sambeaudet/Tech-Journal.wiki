@@ -57,3 +57,11 @@ mgmt01 - Server 2019
 * mgmt01-yourname
 * 172.16.200.11 /28
 * Gateway & DNS 172.16.200.2
+
+***
+
+[Next: Network Firewalls I](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-4:-Network-Firewalls-I)
+
+[Back: Logging](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-2:-Logging)
+
+[Back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC350-F19)
