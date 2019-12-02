@@ -1,3 +1,9 @@
+[back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
+
+[Lab Guide](https://docs.google.com/document/d/1I3AA9RbxkLBIXCpiOkaU1h2Uvw7B2ouaVdm3tHZruIo/edit?usp=sharing)
+
+***
+
 Database nmap scan
 * db_nmap (target IP)
 
@@ -22,6 +28,5 @@ SSH_login auxiliary scanner
 * * cracks ssh username/passwords against a target
 
 ***
-[Lab Guide](https://docs.google.com/document/d/1I3AA9RbxkLBIXCpiOkaU1h2Uvw7B2ouaVdm3tHZruIo/edit?usp=sharing)
 
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
