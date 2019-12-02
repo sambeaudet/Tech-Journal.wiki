@@ -28,6 +28,8 @@ Add DNS Role to mgmt01
 * Yes, it should forward
 * * IP of fw01 LAN interface
 
+                           **
+
 **Configuring sec350.local Reverse Zones**
 * Right-click "Reverse Lookup Zones"
 * New Zone
