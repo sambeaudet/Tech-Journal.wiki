@@ -9,14 +9,14 @@
 **Goals**
 * Configure DNS Server to serve "sec350.local" domain
 
-**
+                           **
 
 **mgmt01**
 * 172.16.200.11, SEC350-MGMT
 
 Add DNS Role to mgmt01
 
-**
+                           **
 
 **Configuring the sec350.local Forward Zones**
 * in DNS manager, right click mgmt01-sam and do "Configure a DNS Server"
@@ -42,13 +42,13 @@ Add DNS Role to mgmt01
 * Make mgmt01-sam point to itself as DNS server
 * You will need firewall rules to allow all hosts to properly nslookup eachother
 
-**
+                              **
 
 * Configure firewalls to start forwarding DNS traffic to DNS server INSTEAD OF 10.0.2.17
 * * set service dns forwarding listen-on eth1, eth2
 * * set service dns forwarding domain sec350.local server 172.16.200.11
 
-**
+                            **
 
 * IPs can now be changed to hostnames in rsyslog configs
 
