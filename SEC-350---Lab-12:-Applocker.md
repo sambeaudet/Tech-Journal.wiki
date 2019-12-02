@@ -1,4 +1,4 @@
-[Next: Data Exfiltration](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350-Lab-13%3A-Data-Exfiltration/_edit)
+[Next: Data Exfiltration](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350-Lab-13:-Data-Exfiltration)
 
 [Back: Zeek](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-11:-Zeek)
 
@@ -45,7 +45,7 @@
 
 ***
 
-[Next: Data Exfiltration](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350-Lab-13%3A-Data-Exfiltration/_edit)
+[Next: Data Exfiltration](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350-Lab-13:-Data-Exfiltration)
 
 [Back: Zeek](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-11:-Zeek)
 
