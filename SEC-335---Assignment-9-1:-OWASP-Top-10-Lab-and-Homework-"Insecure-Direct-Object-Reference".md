@@ -1,3 +1,7 @@
+[back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
+
+***
+
 Insecure Direct Object Reference :
 * Client-State Manipulation and Path Traversal
 
