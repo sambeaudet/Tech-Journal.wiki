@@ -64,3 +64,30 @@ Notice the Logging, ACL and Rules labeled <SEC350 XXX.  We define:
 * Rule that allows the DMZ to only have http access to centos.org
 * * After you complete your squid configuration, make sure you enable and start the squid service.
 
+**
+
+Proxy01 rsyslog client config
+* sending squid logs to log01 (/etc/rsyslog.d/sec350.conf)
+* * user.notice @172.16.200.10
+* * authpriv.* @172.16.200.10
+* * local7.info @172.16.200.10
+* restart rsyslog
+
+**
+
+Configuring WKS-Linux to use Web Proxy in the DMZ
+* On LAN & setup, configure proxy settings:
+* * HTTP proxy: 172.16.50.4
+* * port 3128
+* find LAN to DMZ port 3128/tcp traffic drop in Splunk:
+* * index="remote-syslog" process=kernel host="fw01-sam" DPT=3128
+
+* On fw01, create LAN-to-DMZ rule allowing:
+* * destination address of proxy01 IP
+* * destination tcp port for SQUID
+
+* Allow traffic from DMZ-proxy01 to WAN
+* Replace the existing or create new DMZ-to-WAN rule 15 on fw01 
+* * allowing proxy access WAN using tcp:
+* * * "proxy outbound", protocol tcp, source address 172.16.50.4
+* wks-linux should be able to navigate to champlain.edu
