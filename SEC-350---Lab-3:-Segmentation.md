@@ -21,9 +21,8 @@ fw01 - LAN Configuration
 fw-mgmt
 * Adapter 1: LAN
 * Adapter 2: MGMT
-* * set interface [addresses]
+* * set interface [addresses(https://docs.google.com/spreadsheets/d/1iLD_kMeBHZA18DOjgUJ113uFZU9njgEKCHHgJALDd1A/edit#gid=0)
 
-(https://docs.google.com/spreadsheets/d/1iLD_kMeBHZA18DOjgUJ113uFZU9njgEKCHHgJALDd1A/edit#gid=0)
 Fw01 Static Route
 
 Tell packets going to MGMT to go through the LAN interface on fw-mgmt:
