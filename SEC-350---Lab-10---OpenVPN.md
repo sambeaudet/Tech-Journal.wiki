@@ -73,3 +73,61 @@ On fw01 in /root/cert,
 
                         **
 
+**Create Zone and firewalls for new interface**
+* set zone-policy zone DMZ;LAN;VPN;WAN
+* set firewall name DMZ-to-VPN; VPN-to-DMZ; LAN-to-VPN; VPN-to-LAN;
+
+                       **
+
+**Provisioning VPN Clients**
+* create a cert and private key, and provide a package for the client to use
+* On CA, create a directory for rw01's certificates.
+* Create both key (rw01.pem or rw01.key) as well as the csr
+* * (CA01): cd /etc/pki/CA
+* * mkdir -p vpn/rw01
+* * cd vpn/rw01
+* * openssl req -new -nodes -keyout rw01.pem -out rw01.csr
+* sign rw01's CSR on CA  
+* * openssl ca -in fw01-sam.csr -out fw01-sam.cert
+
+                       **
+
+Zip rw01's directory with a password and transfer it to 10.0.17.100 via scp:
+* (CA01): cd /etc/pki/CA/vpn/rw01
+* cp /etc/pki/CA/cacert.pem .
+* cd ..
+* ls rw01/
+* zip -er client_keys.zip rw01
+* scp client_keys.zip sam.beaudet@cyber@10.0.17.100:
+* ssh sam.beaudet@cyber@10.0.17.100 ls
+
+                      **
+
+**Configure VPN Client (rw01)**
+* (rw01): scp sam.beaudet@cyber@10.0.17.100:~/client_keys.zip .
+* unzip client_keys.zip
+
+                     **
+
+**Create a new + Connection**
+* VPN Connection "VPN-to-SEC350"
+* WAN IP (10.0.17.28) of fw01 as VPN gateway 
+* CA certificate: cacert.pem
+* User certificate: rw01.cert
+* User private key: rw01.pem
+
+                    **
+
+* VPN Connections --> VPN-to-SEC350
+* ifconfig tun0
+
+While SSH'd in vyos,
+* show openvpn server status
+
+***
+
+[Next: Zeek](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-11:-Zeek)
+
+[Back: Enterprise PKI Lab](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-9-%7C-Enterprise-PKI-Lab)
+
+[Back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC350-F19)
