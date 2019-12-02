@@ -1,5 +1,7 @@
 [Next: Segmentation](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-3:-Segmentation)
 
+[Back: Routing and DMZ](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-1:-Routing-and-DMZ)
+
 [Back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC350-F19)
 
 ***
