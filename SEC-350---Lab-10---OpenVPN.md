@@ -63,6 +63,9 @@ On fw01 in /root/cert,
 * set interfaces openvpn vtun0 protocol udp
 * set interfaces openvpn vtun0 server push-route 172.16.150.0/24
 * set interfaces openvpn vtun0 server subnet 172.16.99.0/24
+
+                          **
+
 * set interfaces openvpn tls ca-cert-file /config/auth/cacert.pem
 * set interfaces openvpn tls cert-file /config/auth/fw01-sam.cert
 * set interfaces openvpn tls dh-file /config/auth/dh2048.pem
