@@ -6,7 +6,7 @@
 
 ***
 
-**Downloading and Installing Zeek**
+**Configure Zeek01**
 * cat /etc/netplan/50-cloud-init.yaml
 * Interface 1 - DMZ 172.16.50.4
 * Interface 2 - MGMT 172.16.200.13
