@@ -40,6 +40,8 @@ Add DNS Role to mgmt01
 
 * Create A records with associated reverse pointers for all hosts
 
+                           **
+
 **Configuring the Hosts to use Our Local DNS Server**
 * Make mgmt01-sam point to itself as DNS server
 * You will need firewall rules to allow all hosts to properly nslookup eachother
