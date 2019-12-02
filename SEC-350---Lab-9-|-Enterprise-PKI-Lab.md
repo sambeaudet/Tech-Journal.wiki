@@ -5,6 +5,7 @@
 [Back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC350-F19)
 
 ***
+[Lab Guide](https://docs.google.com/document/d/1HpHIXU0ZlgatGNOWeSi155olOmXFeQpwHukyyh0t9j0/edit)
 
 **Goals**
 * Configure CA, sign and deploy a certificate for web01
