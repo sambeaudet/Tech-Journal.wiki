@@ -1,5 +1,7 @@
 [Back: AppLocker](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-12:-Applocker)
 
+[Back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC350-F19)
+
 ***
 
 **Requirements**
@@ -60,3 +62,9 @@ In Splunk:
 * index=”zeek” sourcetype=”corelight_dns” id.resp_p=53 | stats count by id.resp_h
 * index=”zeek” id.resp_p=53 | stats count by id.orig_h id.resp_h
 * eventtype=”corelight_dns” query=* | top limit=20 qtype_name
+
+***
+
+[Back: AppLocker](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-12:-Applocker)
+
+[Back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC350-F19)
