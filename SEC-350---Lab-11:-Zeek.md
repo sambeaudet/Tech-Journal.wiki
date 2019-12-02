@@ -17,19 +17,19 @@
                    **
 
 Reconfiguring system for cloud-init:
-# dpkg-reconfigure cloud-init
-# apt-get purge cloud-init
-# mkdir backup
-# mv /etc/cloud/ ~/backup
-# mv /var/lib/cloud/ ~/backup/cloud-lib
+* dpkg-reconfigure cloud-init
+* apt-get purge cloud-init
+* mkdir backup
+* mv /etc/cloud/ ~/backup
+* mv /var/lib/cloud/ ~/backup/cloud-lib
 
                   **
 
 Install ntp and verify date
-# apt-get install ntp
-# systemctl start ntp
-# ntpq -p
-# date
+* apt-get install ntp
+* systemctl start ntp
+* ntpq -p
+* date
 
 * apt update
 
