@@ -121,7 +121,13 @@ Link new directory with Apache config files:
                      **
 
 **Hostname Mismatch**
-* add entry to hosts file on srv01
+* add entry to hosts file on srv01 (Windows\System32\drivers\etc)
 * * 172.16.50.5          web01-sam (at end of file)
 * * or **install a dns server on srv01**
+
+                     **
+
+Change SSH server port on CA to 2022 and lock CA down so only SRV01 in management can access it using a **non root user**
+* adjust local firewall rules
+* adjust ssh configurations (selinux)
 
