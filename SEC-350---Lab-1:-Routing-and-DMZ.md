@@ -2,9 +2,8 @@
 
 [Back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC350-F19)
 
-[Lab Guide](https://docs.google.com/document/d/1U-vuOWs3Wg3Q9AuXX03ci-NFCjYoUHSMLQPJ_B0TWDk/edit?usp=sharing)
-
 ***
+[Lab Guide](https://docs.google.com/document/d/1U-vuOWs3Wg3Q9AuXX03ci-NFCjYoUHSMLQPJ_B0TWDk/edit?usp=sharing)
 
 * set system login user (user) authentication plaintext-password (password) 
 * set system login user (user) level admin
