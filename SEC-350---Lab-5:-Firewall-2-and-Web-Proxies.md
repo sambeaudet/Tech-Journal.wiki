@@ -91,3 +91,33 @@ Configuring WKS-Linux to use Web Proxy in the DMZ
 * * allowing proxy access WAN using tcp:
 * * * "proxy outbound", protocol tcp, source address 172.16.50.4
 * wks-linux should be able to navigate to champlain.edu
+
+Navigate to random site on wks-linux and show proxy record
+* index="remote-syslog" reddit process="(squid-1)"
+
+Test access to UVM.EDU
+* should be ACCESS DENIED
+
+**
+
+Lock Down LAN-to-WAN Firewall
+* Remove LAN-to-WAN rule that accepted everything
+
+Linux Updates
+* configure yum on both web01 and log01 to use DMZ based proxy server to communicate to centos.org for updated software
+* * add your proxy address to the top of /etc/yum.conf on both web01 and log01
+* * * #SEC350
+* * * proxy=http://172.16.50.4:3128
+
+**
+
+* In /etc/yum.repos.d/CentOS-Base.repo,
+* * comment out all mirrorlist lines
+* * uncomment baseurl lines
+
+** 
+
+* Do yum clean all and search for wiresahrk to test proxy config on both web and log:
+* * yum clean all
+* * yum search wireshark
+* capture squid traffic of centos.org on splunk
