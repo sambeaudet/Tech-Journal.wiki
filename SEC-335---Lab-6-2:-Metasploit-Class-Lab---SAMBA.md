@@ -1,3 +1,8 @@
+[back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
+
+***
+[Lab Guide](https://docs.google.com/document/d/1ebUoBI2r-jSfVuzrcQ_MKVYv5DGWXmVTfYAkoGs4PEM/edit?usp=sharing)
+
 Find ports being used by Samba on Target 1
 * services
 
