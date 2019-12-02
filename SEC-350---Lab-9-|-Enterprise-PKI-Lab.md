@@ -98,3 +98,30 @@ Obtain CA's public key so browser trusts certs issued by the CA.
 * Modify ssl config file on web01 (/etc/httpd/conf.d/ssl.conf) to reference new certificate and key locations
 * uncomment SSLCertificateChainFile
 * * [See images](https://docs.google.com/document/d/1Zti8eFMEnORynoUnR-5yvbsM7u1z1WN0TtJqzjAn3hk/edit)
+
+                        **
+Link new directory with Apache config files:
+* ls -lZ /etc/httpd/ssl
+* restorecon -R /etc/httpd
+* ls -lZ /etc/httpd/ssl
+* * restart httpd
+                       
+                       **
+
+* Adjust web01's firewall to allow https
+* Navigate to https://172.16.50.5 through a browser on srv01
+
+                      **
+
+**Trust the CA on wks01 or mgmt01**
+* Manage computer certificates -- Control Panel App
+* import cacert.pem into Trusted Root Certification Authorities Certificate Store
+* * adjust .pem extension if need be
+
+                     **
+
+**Hostname Mismatch**
+* add entry to hosts file on srv01
+* * 172.16.50.5          web01-sam (at end of file)
+* * or **install a dns server on srv01**
+
