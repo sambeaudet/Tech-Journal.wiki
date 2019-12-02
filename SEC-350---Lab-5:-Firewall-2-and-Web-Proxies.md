@@ -121,3 +121,11 @@ Linux Updates
 * * yum clean all
 * * yum search wireshark
 * capture squid traffic of centos.org on splunk
+
+***
+
+[Next: Enterprise DNS](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-6-%7C-Enterprise-DNS)
+
+[Back: Network Firewalls I](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-350---Lab-4:-Network-Firewalls-I)
+
+[Back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC350-F19)
