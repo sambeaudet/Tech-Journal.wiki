@@ -1,3 +1,7 @@
+[back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
+
+***
+
 Combine /etc/passwd and /etc/shadow file with "unshadow"
 * unshadow /etc/passwd /etc/shadow > hash_list_to_crack.txt
 
@@ -13,5 +17,7 @@ Single-Crack: fast variations of username and other strings from passwd file
 Wordlist-Crack: Uses default john password dictionary
 
 Incremental: Brute-force – will typically run until stopped by user
+
+***
 
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
