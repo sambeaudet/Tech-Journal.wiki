@@ -14,10 +14,13 @@ Goals:
 * Segment network by adding new network and firewall (MGMT)
 * Move Log01 to MGMT
 
+*
+
 fw01 - LAN Configuration
 * Create a new NAT source rule 15 for the lan
 * * (SKIP -- this should already be done in Lab 1)
 
+*
 
 fw-mgmt
 * Adapter 1: LAN
@@ -27,18 +30,27 @@ fw-mgmt
 * set gateway and nameserver to fw01's LAN interface address
 * * 172.16.150.2
 
+*
+
 fw-mgmt NAT and DNS Configuration
 * create NAT source rules and DNS forwarding on MGMT
 * set hostname
 * set system gateway and name server
 * * 172.16.150.2
+
+*
+
 Fw01 Static Route
 
 Tell packets going to MGMT to go through the LAN interface on fw-mgmt:
 * set protocols static route 172.16.200.0/28 next-hop 172.16.150.3
 
+*
+
 Logging
 * configure web01 and fw01 to send their logs to the new ip of log01
+
+*
 
 mgmt01 - Server 2019
 * configure on SEC350-MGMT network
