@@ -4,6 +4,8 @@
 
 ***
 
+[Lab Guide](https://docs.google.com/document/d/1Ao6jWD0Xo4Lji39jhPJOh1sXzHCgJzjvXuWzoIa8qNU/edit)
+
 **Requirements**
 * Rw01 to perform Exfil
 * Srv01 to access Splink
