@@ -18,6 +18,7 @@ fw01 - LAN Configuration
 * Create a new NAT source rule 15 for the lan
 * * (SKIP -- this should already be done in Lab 1)
 
+
 fw-mgmt
 * Adapter 1: LAN
 * Adapter 2: MGMT
