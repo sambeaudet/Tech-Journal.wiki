@@ -1,5 +1,7 @@
 [Next: Insecure Direct Object Reference](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Assignment-9-1:-OWASP-Top-10-Lab-and-Homework-%22Insecure-Direct-Object-Reference%22)
 
+[Back: Pen Test Review & Installing Backdoors](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Lab-8-1:-Pen-Test-Review-and-Installing-Backdoors--Target-3-Lab-Assignment)
+
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
 
 ***
