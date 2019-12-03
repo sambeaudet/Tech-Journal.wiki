@@ -2,6 +2,8 @@
 
 [Back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
 
+***
+
 [Lab Guide](https://docs.google.com/document/d/1FHCloldOofTBkWXHmpdSRcsWhpQVk0172YKh4T0CDqs/edit)
 
 ***
