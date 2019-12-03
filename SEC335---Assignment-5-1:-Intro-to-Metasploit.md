@@ -1,3 +1,5 @@
+[Back: Password-Guessing](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Lab-5-1:-Password-Guessing-Class-Activity)
+
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
 
 ***
