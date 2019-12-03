@@ -1,3 +1,5 @@
+[Next: Nessus Lab Prep](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Lab-4-1:-Nessus-Prep)
+
 [Back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
 
 ***
