@@ -1,5 +1,7 @@
 [Next: John the Ripper](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Lab-9-1:-John-the-Ripper-Class-Activity)
 
+[Back: Shellshock Exploit](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Lab-7-1:-Shellshock-Exploit-Class-Activity)
+
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
 
 ***
