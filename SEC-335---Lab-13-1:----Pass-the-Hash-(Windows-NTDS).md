@@ -1,3 +1,5 @@
+[Back: Windows Auth 4](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Lab-12-4:-Windows-Auth-4)
+
 [Back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
 
 [Lab Guide](https://docs.google.com/document/d/1xxK074drHR__iKFafYhnLpVMP4WdIxID8gy5clVXtLs/edit)
