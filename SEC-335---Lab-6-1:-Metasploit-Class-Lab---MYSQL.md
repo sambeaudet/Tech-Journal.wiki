@@ -34,6 +34,8 @@ On another Kali Terminal
 * mysql -u root -p [cracked password] -h [ip of targ1]
 * use the load_file function to access /etc/passwd
 
+                         **
+
 SSH_login auxiliary scanner
 * use auxiliary/scanner/ssh/ssh_login
 * * cracks ssh username/passwords against a target
