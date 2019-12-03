@@ -1,3 +1,5 @@
+[Next: Target 1 and Payload Definitions](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-355---Assignment-6-1:-Target-1-and-Payload-Assignment)
+
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
 
 ***
