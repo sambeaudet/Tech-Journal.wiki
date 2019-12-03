@@ -1,5 +1,7 @@
 [Next: Metasploit Lab -- Samba](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Lab-6-2:-Metasploit-Class-Lab---SAMBA)
 
+[Back: Intro to Metasploit](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335---Assignment-5-1:-Intro-to-Metasploit)
+
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
 
 [Lab Guide](https://docs.google.com/document/d/1I3AA9RbxkLBIXCpiOkaU1h2Uvw7B2ouaVdm3tHZruIo/edit?usp=sharing)
