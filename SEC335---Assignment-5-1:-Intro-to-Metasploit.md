@@ -22,5 +22,22 @@ hosts
 
 services
 
+**Create Workspaces**
+* Msf> workspace -a [name of worspace]
+* Create workspace SEC335Summer2019
+
+**db_nmap scan of Target1**
+* db_nmap [IP]
+* 'hosts' to view hosts
+* 'services' to view services
+
+                          **
+
+**Part II**
+Perform nmap scan outside metasploit
+Import scan: (msf>:)
+* db_import nameofscan.xml
+* hosts
+
 ***
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
