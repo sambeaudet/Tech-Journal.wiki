@@ -6,6 +6,8 @@
 
 ***
 
+[Lab Guide](https://docs.google.com/document/d/1ReblBWh16iTbU2i3SEsTeRqhPrT3rRQ8GTsIK_UJRa8/edit)
+
 **Setup OpenVAS Box**
 * root/sec335test
 * OpenVAS key on desktop
