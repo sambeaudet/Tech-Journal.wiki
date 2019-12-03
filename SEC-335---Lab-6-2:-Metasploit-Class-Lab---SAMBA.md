@@ -5,14 +5,19 @@
 
 Find ports being used by Samba on Target 1
 * services
+* * 139
+* * 445
 
 Auxiliary scanner for SMB Version
 * use auxiliary/scanner/smb/smb_version
+* * CVE-2012-1182
+* 
 
 Target 1 uses Samba version 3.0.20
 * valid exploits:
 * * use exploit/multi/samba/usermap_script
 * * * dll code injection for gaining shell
+* * set a payload (unix netcat bind) to gain shell
 
 [Lab Guide](https://docs.google.com/document/d/1ebUoBI2r-jSfVuzrcQ_MKVYv5DGWXmVTfYAkoGs4PEM/edit?usp=sharing)
 
