@@ -1,5 +1,7 @@
 [Next: PHP Web Shells](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---PHP-Web-Shells)
 
+[Back: John the Ripper](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Lab-9-1:-John-the-Ripper-Class-Activity)
+
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
 
 ***
