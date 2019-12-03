@@ -2,6 +2,8 @@
 
 [Lab Guide](https://docs.google.com/document/d/1xxK074drHR__iKFafYhnLpVMP4WdIxID8gy5clVXtLs/edit)
 
+***
+
 **Required Resources**
 * https://cyber-web/F19/Class VM's/SEC-335/SEC335_Windows_Server_2016.ova
 
