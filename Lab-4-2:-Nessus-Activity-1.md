@@ -1,5 +1,7 @@
 [Next: Nessus Activity 2](https://github.com/sambeaudet/Tech-Journal/wiki/Lab-4-3:-Nessus-Activity-2---Privileged-Scan)
 
+[Back: Nessus Lab Prep](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Lab-4-1:-Nessus-Prep)
+
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
 
 [Lab Guide:](https://docs.google.com/document/d/1NpWoqIFUrc13Va1ZKtuXES7gXVpZc6tmIHMCuvHb4J8/edit?usp=sharing)
