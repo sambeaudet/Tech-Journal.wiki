@@ -2,6 +2,8 @@
 
 ***
 
+[Vulnerability Assessment](https://docs.google.com/document/d/1IxVzHUF8zGD6rnSDkwT7b93A-XFJjUS8hqWALb3WrtA/edit)
+
 **Resources**
 * Target 3
 * * sec335admin/sec335test
