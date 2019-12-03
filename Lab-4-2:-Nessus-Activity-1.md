@@ -3,3 +3,17 @@ In this lab we used Nessus to run a vulnerability scan against our host-only net
 [Lab Guide:](https://docs.google.com/document/d/1NpWoqIFUrc13Va1ZKtuXES7gXVpZc6tmIHMCuvHb4J8/edit?usp=sharing)
 
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
+
+***
+
+**Nessus Scan**
+* Make sure on Host-Only
+* Policies --> New --> Advanced Scan
+* Name scan
+* Discovery --> Host Discovery --> Uncheck "Test local host"
+* Plugins --> Disable "Local Security Checks"
+* * Only works if login is allowed
+* Go to Scans and select the scan
+* Add host-only network as target
+* * Name Scan
+* * Launch Scan
