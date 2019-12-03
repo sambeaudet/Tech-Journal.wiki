@@ -4,6 +4,8 @@
 
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
 
+***
+
 [Lab Guide](https://docs.google.com/document/d/1rtjghqUfK9ZBj46G_lEutwWqstAMVe6lChIMZXaqh90/edit?usp=sharing)
 
 In this lab we performed a Privileged Nessus Scan against Target 1 of the private host only network. 
