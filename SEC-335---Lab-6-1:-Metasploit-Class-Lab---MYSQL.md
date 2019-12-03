@@ -24,10 +24,12 @@ Modules
 * unset (variable_name)
 
 **Explore MySQL**
+
 Mysql_login auxiliary scanner
 * use scanner/mysql/mysql_login
 * edit variables/settings and exploit
 * * this should uncover the root password for MySQL.
+
 On another Kali Terminal
 * mysql -u root -p [cracked password] -h [ip of targ1]
 * use the load_file function to access /etc/passwd
