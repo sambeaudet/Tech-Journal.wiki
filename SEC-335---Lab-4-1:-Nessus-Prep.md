@@ -1,3 +1,5 @@
+[Next: Nessus Activity 1](https://github.com/sambeaudet/Tech-Journal/wiki/Lab-4-2:-Nessus-Activity-1)
+
 [Back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
 
 [Lab Guide](https://docs.google.com/document/d/1yc5InTYuDnq3REAiCN4XFTKh5YPYYamF9taTfwMNSj4/edit)
