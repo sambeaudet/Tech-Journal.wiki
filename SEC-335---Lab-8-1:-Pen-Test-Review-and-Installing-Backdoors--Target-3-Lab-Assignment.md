@@ -2,6 +2,10 @@
 
 ***
 
+**Resources**
+* Target 3
+* * sec335admin/sec335test
+* Configure Kali and Target3 on Host only
 Tools to setup
 * nmap
 * nessus
@@ -23,15 +27,31 @@ NMAP to scan open ports
 ***
 
 OpenVAS scan
+* test for vulnerable ports found with nmap
 
 ***
 
 Nessus Scan
+* test for vulnerable ports found with nmap
+
 
 ***
 
 Metasploit
+* Find as many ways to access server (obtain Root Level access)
 
 ***
+
+**Installing a Backdoor**
+* add netcat commands to Apache start script
+* * /etc/init.d/apache2
+* * add command after ENV path
+* * Use the -l -p and -e switches for nc to start a listener with a /bin/bash shell on port 1060
+* * run apache2 script
+* * show that a backdoor is running
+
+***
+
+**Pen Test Report**
 
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
