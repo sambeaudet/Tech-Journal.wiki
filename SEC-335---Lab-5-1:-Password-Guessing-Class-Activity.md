@@ -1,5 +1,7 @@
 [Next: Metasploit Lab -- MYSQL](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Lab-6-1:-Metasploit-Class-Lab---MYSQL)
 
+[Back: Nessus Activity 2](https://github.com/sambeaudet/Tech-Journal/wiki/Lab-4-3:-Nessus-Activity-2---Privileged-Scan)
+
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
 
 [Lab Guide](https://docs.google.com/document/d/1tJYhPbGcRQqOtT6Hql-5PZi0urn8YwrU9o6Ircw0Rug/edit?usp=sharing)
