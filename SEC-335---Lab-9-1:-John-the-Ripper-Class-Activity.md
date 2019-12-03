@@ -6,6 +6,8 @@
 
 ***
 
+[Lab Guide](https://docs.google.com/document/d/1WR5xDQKjigif1zj8OQxrdTPZq4S364LltA7J8df9WPQ/edit)
+
 Combine /etc/passwd and /etc/shadow file with "unshadow"
 * unshadow /etc/passwd /etc/shadow > hash_list_to_crack.txt
 
