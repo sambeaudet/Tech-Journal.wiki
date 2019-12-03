@@ -1,5 +1,7 @@
 [Next: Shellshock Exploit Activity](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Lab-7-1:-Shellshock-Exploit-Class-Activity)
 
+[Back: Metasploit Lab -- SAMBA](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Lab-6-2:-Metasploit-Class-Lab---SAMBA)
+
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
 
 [Lab Guide](https://docs.google.com/document/d/1uMipWjlmvN1085As6rnEtLT0ITKTuwa2sS5Q0KZyY-U/edit?usp=sharing)
