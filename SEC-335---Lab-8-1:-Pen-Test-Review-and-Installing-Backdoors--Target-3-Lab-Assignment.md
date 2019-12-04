@@ -45,14 +45,19 @@ Nessus Scan
 
 Metasploit
 * Find as many ways to access server (obtain Root Level access)
+
 Ingreslock
 * telnet [IP of target] 1524(port)
+
 DistCC Detection and Remote Code Execution
 * use unix/misc/distcc_exec
+
 PostgreSQL - Weak Password
 * use exploit/linux/postgre/postgre_payload
+
 NVT: PHP-CGI
 * use multi/http/php_cgi_arg_injection
+
 NVT: vsftpd
 * use unix/ftp/vsftpd_234_backdoor
 
