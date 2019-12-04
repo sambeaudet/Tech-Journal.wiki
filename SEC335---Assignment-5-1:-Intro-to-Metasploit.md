@@ -6,6 +6,8 @@
 
 ***
 
+[Lab Guide](https://docs.google.com/document/d/1dkwbbnDmsVRxJuNE8EDppOXKTfQA15p7_sHQwzPn5nE/edit)
+
 [Guide to initializing metasploit on linux](https://docs.kali.org/general-use/starting-metasploit-framework-in-kali)
 
 [Using the Database in Metasploit](https://www.offensive-security.com/metasploit-unleashed/using-databases/#Creds)
