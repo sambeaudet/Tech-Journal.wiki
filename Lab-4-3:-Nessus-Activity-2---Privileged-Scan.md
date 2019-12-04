@@ -1,4 +1,4 @@
-[Next: Password-Guessing](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Lab-5-1:-Password-Guessing-Class-Activity)
+[Next: Intro to Metasploit](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335---Assignment-5-1:-Intro-to-Metasploit)
 
 [Back: Nessus Activity 1](https://github.com/sambeaudet/Tech-Journal/wiki/Lab-4-2:-Nessus-Activity-1)
 
