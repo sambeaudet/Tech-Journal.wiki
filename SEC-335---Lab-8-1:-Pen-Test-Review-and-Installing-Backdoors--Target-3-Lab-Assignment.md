@@ -46,6 +46,8 @@ Nessus Scan
 **Metasploit**
 * Find as many ways to access server (obtain Root Level access)
 
+                              **
+
 Ingreslock
 * telnet [IP of target] 1524(port)
 
