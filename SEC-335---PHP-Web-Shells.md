@@ -62,3 +62,17 @@ These techniques include:
 * gzdeflate()   - Compresses a string using DEFLATE data format. 
 * gzinflate() decompresses it
 * str_rot13()  - Shifts every letter of a given string 13 places in the alphabet
+
+ "/etc/passwd" becomes:
+base64: L2V0Yy9wYXNzd2QK
+rot13:  /rgp/cnffjq
+gzip: ?O-I?/H,..O?
+
+
+***
+
+[Next: Browser Exploitation Framework](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Lab-11-1:-Browser-Exploitation-Framework-Lab)
+
+[Back: Insecure Direct Object Reference](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Assignment-9-1:-OWASP-Top-10-Lab-and-Homework-%22Insecure-Direct-Object-Reference%22)
+
+[back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
