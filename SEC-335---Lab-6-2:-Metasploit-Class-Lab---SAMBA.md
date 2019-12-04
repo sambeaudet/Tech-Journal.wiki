@@ -22,6 +22,7 @@ Target 1 uses Samba version 3.0.20
 * * use exploit/multi/samba/usermap_script
 * * * dll code injection for gaining shell
 * * set a payload (unix netcat bind) to gain shell
+* Start Wireshark and run exploit to capture traffic
 
 [Lab Guide](https://docs.google.com/document/d/1ebUoBI2r-jSfVuzrcQ_MKVYv5DGWXmVTfYAkoGs4PEM/edit?usp=sharing)
 
