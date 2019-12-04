@@ -49,4 +49,8 @@ https://www.grc.com/port_139.htm
 
 ***
 
+[Next: Shellshock Exploit Activity](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Lab-7-1:-Shellshock-Exploit-Class-Activity)
+
+[Back: Metasploit Lab -- SAMBA](https://github.com/sambeaudet/Tech-Journal/wiki/SEC-335---Lab-6-2:-Metasploit-Class-Lab---SAMBA)
+
 [back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC335-F19)
