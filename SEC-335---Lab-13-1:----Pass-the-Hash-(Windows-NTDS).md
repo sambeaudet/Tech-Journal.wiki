@@ -8,6 +8,7 @@
 
 **Required Resources**
 * https://cyber-web/F19/Class VM's/SEC-335/SEC335_Windows_Server_2016.ova
+* Administrator/haxor
 
 Active Directory located in windows/ntds/NTDS.dit
 
