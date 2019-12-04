@@ -13,6 +13,8 @@
 * Make a list of live hosts on the network
 * * nmap -sS -T5 [network]
 
+***
+
 **Hosts file**
 * Make a txt file to house a list of IPs from the network scanned
 * Do a TCP SYN Scan against the target list on TCP port 80:
