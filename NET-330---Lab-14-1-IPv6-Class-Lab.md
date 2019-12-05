@@ -65,7 +65,7 @@ Desktop Command Prompt:
 
 ***
 
-**Step III: Repeat Steps I and II for Middlebury
+**Step III: Repeat Steps I and II for Middlebury**
 
 1.
 
@@ -73,7 +73,7 @@ Make sure to update the IPv6 networks/prefixes for Middlebury
 
 ***
 
-**Step IV: Configure VTEL Router
+**Step IV: Configure VTEL Router**
 
 1.
 
@@ -97,7 +97,7 @@ Exit config and run
 
 ***
 
-**Step V: Configure Middlebury and Champlain router ISP interfaces to get IPv6 addresses***
+**Step V: Configure Middlebury and Champlain router ISP interfaces to get IPv6 addresses**
 
 1.
 
