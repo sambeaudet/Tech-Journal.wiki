@@ -17,6 +17,7 @@
 ***
 
 **Step 1: Configure the Champlain College Router**
+
 1.
 
 * Assign a General Prefix for the internal Champlain network
