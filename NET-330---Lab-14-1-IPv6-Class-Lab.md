@@ -8,11 +8,11 @@
 * Successfully ping between an IPv6 host at Champlain and an IPv6 Host at Middlebury
 
 **Guidelines**
-* 2620:E4:C000:0/64 assigned prefix to Champlain College
+* **2620:E4:C000:0/64** assigned prefix to **Champlain College**
 
-* 2001:1890:139D:0/64 assigned prefix to Middlebury College
+* **2001:1890:139D:0/64** assigned prefix to **Middlebury College**
 
-* 1800:2200:185:0/64 is the network used by the ISP, VTEL, to connect Champlain and Middlebury.
+* **1800:2200:185:0/64** is the network used by the **ISP, VTEL,** to connect **Champlain and Middlebury.**
 
 ***
 
