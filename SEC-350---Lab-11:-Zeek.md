@@ -71,7 +71,7 @@ Apply custom Zeek configurations
 
                          **
 Add Zeek binaries path to $PATH:
-* export $PATH /opt/zeek/bin
+* export PATH=$PATH:/opt/bin/zeek
 
 zeekctl to start, then deploy, then check **status**
 
