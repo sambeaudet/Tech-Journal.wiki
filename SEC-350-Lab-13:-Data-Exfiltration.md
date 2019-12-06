@@ -35,7 +35,7 @@
 
 **Installing Iodine and creating a DNS Tunnel**
 * on Rw01, install iodine
-* sudo apt install iodine
+* * sudo apt install iodine
 * connect to iodine server:
 * * sudo iodine -I 50 -f -P z00m12345 -r <IPADDR/DOMAIN> sec350.4orensics.com
 
