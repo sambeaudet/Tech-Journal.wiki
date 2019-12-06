@@ -5,6 +5,7 @@
 [Back](https://github.com/sambeaudet/Tech-Journal/wiki/SEC350-F19)
 
 ***
+[Lab Guide](https://docs.google.com/document/d/1Knka-LhCEW6q8xVOmNixzq6y6ZvrwTFeaYnDAOJrfrk/edit)
 
 **Configure Zeek01**
 * cat /etc/netplan/50-cloud-init.yaml
