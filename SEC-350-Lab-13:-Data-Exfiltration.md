@@ -37,7 +37,7 @@
 * on Rw01, install iodine
 * * sudo apt install iodine
 * connect to iodine server:
-* * sudo iodine -I 50 -f -P z00m12345 -r <IPADDR/DOMAIN> sec350.4orensics.com
+* * sudo iodine -I 50 -f -P z00m12345 -r 138.197.5.117 sec350.4orensics.com
 
                            **
 
