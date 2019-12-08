@@ -14,7 +14,7 @@ Goals:
 * Segment network by adding new network and firewall (MGMT)
 * Move Log01 to MGMT
 
-                                                   **
+                                                   ***
 
 fw01 - LAN Configuration
 * Create a new NAT source rule 15 for the lan
