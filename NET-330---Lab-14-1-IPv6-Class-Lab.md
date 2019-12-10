@@ -23,7 +23,7 @@
 * Assign a General Prefix for the internal Champlain network
 * * config mode: "ipv6 general-prefix champ-pre [ipv6_prefix_for_champlain]
 * * * champ-pre refers to champlain's prefix; champ-pre can be anything
-* * * "ipv6_prefix_for_champlain" is 2620:E4:C000:0/64
+* * * "ipv6_prefix_for_champlain" is 2620:E4:C000::0/64
 
 2.
 
