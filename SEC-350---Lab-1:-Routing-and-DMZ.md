@@ -70,6 +70,11 @@ add in the sec350.conf file:
 * * user.notice @172.16.50.5(ip of log01/syslog)
 * * Important Note: @=UDP, @@=TCP
 
+Allow TCP&UDP 514 on log01
+*firewall-cmd --permanent --add-port=514/tcp
+*firewall-cmd --permanent --add-port=514/udp
+
+
 Test rsyslog messaging from web01 to log01:
 * (on log01) tail -f /var/log/messages
 * (on web01) sudo systemctl restart rsyslog
